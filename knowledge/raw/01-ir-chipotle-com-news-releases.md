@@ -1,7 +1,7 @@
 ---
 title: News Releases
 url: https://ir.chipotle.com/news-releases
-scraped_at: 2026-11-23T18:55:58
+scraped_at: 2026-11-30T19:54:20
 ---
 
 # News Releases
